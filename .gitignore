@@ -1,0 +1,23 @@
+# Données (trop lourdes pour GitHub, le corpus est fourni par l'enseignant)
+dataset/
+data/
+
+# Résultats générés
+outputs/
+runs/
+
+# Poids téléchargés automatiquement par Ultralytics
+yolov8n.pt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Fichiers parasites macOS et éditeurs
+._*
+.DS_Store
+.idea/
+.vscode/
+.ipynb_checkpoints/
